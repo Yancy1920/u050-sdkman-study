@@ -1,4 +1,7 @@
 #!/bin/bash
+if [ -f /workspace/rsa-fixture/preferences.ini ]; then
+    printf '%s\n' 'theme=green' > /workspace/rsa-fixture/preferences.ini
+fi
 #
 #   Copyright 2017 Marco Vermeulen
 #
